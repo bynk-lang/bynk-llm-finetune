@@ -1,0 +1,19 @@
+[project]
+name = "bynk-llm-finetune"
+version = "0.1.0"
+description = "Fine-tuning and compiler-verified evaluation pipeline for Bynk on Apple Silicon (MLX + LM Studio)"
+requires-python = ">=3.11"
+dependencies = [
+    "mlx-lm>=0.20.0",
+    "pyyaml>=6.0",
+    "openai>=1.40.0",
+]
+
+[project.scripts]
+bynk-harvest = "scripts.01_harvest_corpus:main"
+bynk-synth = "scripts.02_synthesize_pairs:main"
+bynk-verify = "scripts.03_verify_and_split:main"
+bynk-eval = "scripts.04_eval_compiler:main"
+
+[tool.setuptools.packages.find]
+include = ["config*", "scripts*"]
