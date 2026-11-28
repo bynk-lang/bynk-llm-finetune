@@ -9,11 +9,5 @@ dependencies = [
     "openai>=1.40.0",
 ]
 
-[project.scripts]
-bynk-harvest = "scripts.01_harvest_corpus:main"
-bynk-synth = "scripts.02_synthesize_pairs:main"
-bynk-verify = "scripts.03_verify_and_split:main"
-bynk-eval = "scripts.04_eval_compiler:main"
-
 [tool.setuptools.packages.find]
 include = ["config*", "scripts*"]
